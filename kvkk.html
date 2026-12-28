@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="tr">
 <head>
   <meta charset="UTF-8">
@@ -14,7 +14,7 @@
         <a href="index.html">Tümü</a>
         <a href="terms-of-service.html">Kullanım Şartları</a>
         <a href="privacy-policy.html">Gizlilik Politikası</a>
-        <a href="kvkk.html" aria-current="page">KVKK Aydınlatma Metni</a>
+        <a href="kvkk.html" class="active">KVKK Aydınlatma Metni</a>
         <a href="cookies.html">Çerez ve SDK Tercihleri</a>
         <a href="open-source.html">Açık Kaynak</a>
       </nav>
@@ -29,27 +29,32 @@
   </header>
 
   <main class="layout">
-    <aside class="toc">
-      <h2>İçindekiler</h2>
-      <a href="#veri-sorumlusu">1. Veri Sorumlusu</a>
-      <a href="#kapsam">2. İşlenen Veriler ve Cihaz İçi İlke</a>
-      <a href="#amac">3. İşleme Amaçları</a>
-      <a href="#hukuki">4. Hukuki Sebepler</a>
-      <a href="#aktarim">5. Üçüncü Taraflara Aktarım</a>
-      <a href="#yontem">6. Toplama Yöntemi</a>
-      <a href="#guvenlik">7. Güvenlik Önlemleri</a>
-      <a href="#haklar">8. KVKK Madde 11 Haklarınız</a>
+    <aside class="toc" aria-label="Bu sayfada">
+      <button type="button" class="toc-toggle" aria-expanded="true">
+        <span>Bu sayfada</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"></polyline></svg>
+      </button>
+      <ul class="toc-list">
+        <li><a href="#veri-sorumlusu"><span class="num">1.</span><span>Veri Sorumlusu</span></a></li>
+        <li><a href="#kapsam"><span class="num">2.</span><span>İşlenen Veriler ve Cihaz İçi İlke</span></a></li>
+        <li><a href="#amac"><span class="num">3.</span><span>İşleme Amaçları</span></a></li>
+        <li><a href="#hukuki"><span class="num">4.</span><span>Hukuki Sebepler</span></a></li>
+        <li><a href="#aktarim"><span class="num">5.</span><span>Üçüncü Taraflara Aktarım</span></a></li>
+        <li><a href="#yontem"><span class="num">6.</span><span>Toplama Yöntemi</span></a></li>
+        <li><a href="#guvenlik"><span class="num">7.</span><span>Güvenlik Önlemleri</span></a></li>
+        <li><a href="#haklar"><span class="num">8.</span><span>KVKK Madde 11 Haklarınız</span></a></li>
+      </ul>
     </aside>
 
     <article class="content">
-      <section id="veri-sorumlusu">
-        <h2>1. Veri Sorumlusu</h2>
+      <section class="doc-section" id="veri-sorumlusu">
+        <h2><span class="num">1.</span> Veri Sorumlusu</h2>
         <p><strong>Hasan ÇELENK</strong> (Melvora: Galeri ve Kasa geliştiricisi)<br>
         İletişim / Başvuru e-postası: <a href="mailto:info@hasancelenk.com">info@hasancelenk.com</a></p>
       </section>
 
-      <section id="kapsam">
-        <h2>2. İşlenen Veriler ve Cihaz İçi İlke</h2>
+      <section class="doc-section" id="kapsam">
+        <h2><span class="num">2.</span> İşlenen Veriler ve Cihaz İçi İlke</h2>
         <p>Melvora’da üyelik/hesap sistemi bulunmamaktadır. Geliştirici tarafından herhangi bir sunucuda kullanıcı fotoğrafı, videosu, dosya adı, konum bilgisi, hash veya kasa içeriği saklanmaz.</p>
         <ul>
           <li><strong>Cihaz içinde kalan veriler:</strong> Galeri tarama sonuçları, SHA-256 içerik özetleri, görsel özellik vektörleri, yerel etiket/favoriler, kasa şifreli dosyaları, PIN doğrulayıcısı ve özet temizlik istatistikleri.</li>
@@ -57,13 +62,13 @@
         </ul>
       </section>
 
-      <section id="amac">
-        <h2>3. İşleme Amaçları</h2>
+      <section class="doc-section" id="amac">
+        <h2><span class="num">3.</span> İşleme Amaçları</h2>
         <p>Cihaz içi veriler yalnızca kullanıcının galeri temizleme, kopya tespiti, medya dönüştürme ve güvenli kasa hizmetlerinden yararlanabilmesi için işlenir. Reklam SDK’sı verileri ise reklamların sunulması, sıklığın sınırlandırılması, ölçümleme ve sahtekarlık önleme amaçlarıyla işlenir.</p>
       </section>
 
-      <section id="hukuki">
-        <h2>4. Hukuki Sebepler</h2>
+      <section class="doc-section" id="hukuki">
+        <h2><span class="num">4.</span> Hukuki Sebepler</h2>
         <ul>
           <li>KVKK m. 5/2-c: Uygulama özelliklerinin cihaz üzerinde sunulması (sözleşmenin ifası).</li>
           <li>KVKK m. 5/1: Reklam tercihleri ve UMP kapsamında alınan açık rıza (gerekli bölgelerde).</li>
@@ -71,23 +76,23 @@
         </ul>
       </section>
 
-      <section id="aktarim">
-        <h2>5. Üçüncü Taraflara Aktarım</h2>
+      <section class="doc-section" id="aktarim">
+        <h2><span class="num">5.</span> Üçüncü Taraflara Aktarım</h2>
         <p>Medya dosyalarınız ve kasa içerikleriniz hiçbir üçüncü tarafa aktarılmaz. Yalnızca reklam gösterimi kapsamında Google AdMob (Google LLC) SDK’sı kendi gizlilik politikası çerçevesinde reklam/teknik verileri işleyebilir; bu süreçte yurt dışı sunucular kullanılabilir.</p>
       </section>
 
-      <section id="yontem">
-        <h2>6. Toplama Yöntemi</h2>
+      <section class="doc-section" id="yontem">
+        <h2><span class="num">6.</span> Toplama Yöntemi</h2>
         <p>Cihaz içi veriler kullanıcının verdiği işletim sistemi medya izinleriyle cihaz üzerinde yerel olarak okunur. Reklam SDK’sı verileri uygulama çalışırken elektronik ortamda otomatik olarak işlenir.</p>
       </section>
 
-      <section id="guvenlik">
-        <h2>7. Güvenlik Önlemleri</h2>
+      <section class="doc-section" id="guvenlik">
+        <h2><span class="num">7.</span> Güvenlik Önlemleri</h2>
         <p>Kasa dosyaları doğrulanmış şifreleme ile saklanır; PIN kodu PBKDF2-HMAC-SHA256 (600.000 tur) ile korunur; Android otomatik yedeklemesi kapalıdır; ekran görüntüsü koruması (<code>FLAG_SECURE</code>) ve daraltılmış <code>FileProvider</code> uygulanır. Firebase Analytics ve Crashlytics kaldırılmıştır.</p>
       </section>
 
-      <section id="haklar">
-        <h2>8. KVKK Madde 11 Haklarınız</h2>
+      <section class="doc-section" id="haklar">
+        <h2><span class="num">8.</span> KVKK Madde 11 Haklarınız</h2>
         <p>6698 sayılı KVKK’nın 11. maddesi uyarınca kişisel verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltme/silme isteme ve itiraz etme haklarına sahipsiniz. Başvurularınızı <a href="mailto:info@hasancelenk.com">info@hasancelenk.com</a> adresine iletebilirsiniz. Yerel veriler uygulama ayarlarından veya uygulamanın kaldırılmasıyla doğrudan silinebilir.</p>
       </section>
     </article>

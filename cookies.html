@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="tr">
 <head>
   <meta charset="UTF-8">
@@ -15,7 +15,7 @@
         <a href="terms-of-service.html">Kullanım Şartları</a>
         <a href="privacy-policy.html">Gizlilik Politikası</a>
         <a href="kvkk.html">KVKK Aydınlatma Metni</a>
-        <a href="cookies.html" aria-current="page">Çerez ve SDK Tercihleri</a>
+        <a href="cookies.html" class="active">Çerez ve SDK Tercihleri</a>
         <a href="open-source.html">Açık Kaynak</a>
       </nav>
       <h1>Çerez ve SDK Tercihleri</h1>
@@ -27,28 +27,33 @@
   </header>
 
   <main class="layout">
-    <aside class="toc">
-      <h2>İçindekiler</h2>
-      <a href="#web">1. Web Sayfalarında Çerezler</a>
-      <a href="#yerel">2. Uygulama İçi Yerel Depolama</a>
-      <a href="#sdk">3. Kullanılan SDK Envanteri</a>
-      <a href="#yonetim">4. Tercihlerinizi Yönetme</a>
-      <a href="#iletisim">5. İletişim</a>
+    <aside class="toc" aria-label="Bu sayfada">
+      <button type="button" class="toc-toggle" aria-expanded="true">
+        <span>Bu sayfada</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"></polyline></svg>
+      </button>
+      <ul class="toc-list">
+        <li><a href="#web"><span class="num">1.</span><span>Web Sayfalarında Çerezler</span></a></li>
+        <li><a href="#yerel"><span class="num">2.</span><span>Uygulama İçi Yerel Depolama</span></a></li>
+        <li><a href="#sdk"><span class="num">3.</span><span>Kullanılan SDK Envanteri</span></a></li>
+        <li><a href="#yonetim"><span class="num">4.</span><span>Tercihlerinizi Yönetme</span></a></li>
+        <li><a href="#iletisim"><span class="num">5.</span><span>İletişim</span></a></li>
+      </ul>
     </aside>
 
     <article class="content">
-      <section id="web">
-        <h2>1. Web Sayfalarında Çerezler</h2>
+      <section class="doc-section" id="web">
+        <h2><span class="num">1.</span> Web Sayfalarında Çerezler</h2>
         <p>Bu yasal bilgilendirme sayfaları statik HTML belgeleridir; takip, reklam veya analitik çerezi yerleştirmez.</p>
       </section>
 
-      <section id="yerel">
-        <h2>2. Uygulama İçi Yerel Depolama</h2>
+      <section class="doc-section" id="yerel">
+        <h2><span class="num">2.</span> Uygulama İçi Yerel Depolama</h2>
         <p>Melvora; dil ve tema seçimi, tarama önbellek günlüğü, yerel etiket/favoriler, reklam gösterim zaman damgası ve özet temizlik istatistiklerini yalnızca cihazınızda tutar.</p>
       </section>
 
-      <section id="sdk">
-        <h2>3. Kullanılan SDK Envanteri</h2>
+      <section class="doc-section" id="sdk">
+        <h2><span class="num">3.</span> Kullanılan SDK Envanteri</h2>
         <ul>
           <li><strong>Google Mobile Ads (AdMob) &amp; UMP:</strong> Reklam sunumu ve izin yönetimi.</li>
           <li><strong>Google Play In-App Updates (Android):</strong> Yeni uygulama sürümü kontrolü.</li>
@@ -57,16 +62,16 @@
         </ul>
       </section>
 
-      <section id="yonetim">
-        <h2>4. Tercihlerinizi Yönetme</h2>
+      <section class="doc-section" id="yonetim">
+        <h2><span class="num">4.</span> Tercihlerinizi Yönetme</h2>
         <ul>
           <li>Gerekli bölgelerde uygulama içinde <strong>Ayarlar → Reklam gizlilik tercihleri</strong> üzerinden UMP rızanızı güncelleyebilirsiniz.</li>
           <li>Android cihaz ayarlarından (<em>Google → Reklamlar</em>) reklam kimliğinizi sıfırlayabilir veya kişiselleştirilmiş reklamları kapatabilirsiniz.</li>
         </ul>
       </section>
 
-      <section id="iletisim">
-        <h2>5. İletişim</h2>
+      <section class="doc-section" id="iletisim">
+        <h2><span class="num">5.</span> İletişim</h2>
         <p>Sorularınız için: <a href="mailto:info@hasancelenk.com">info@hasancelenk.com</a></p>
       </section>
     </article>

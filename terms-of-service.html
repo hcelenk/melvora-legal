@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="tr">
 <head>
   <meta charset="UTF-8">
@@ -12,7 +12,7 @@
     <div class="hero-inner">
       <nav class="top-nav" aria-label="Yasal dokümanlar">
         <a href="index.html">Tümü</a>
-        <a href="terms-of-service.html" aria-current="page">Kullanım Şartları</a>
+        <a href="terms-of-service.html" class="active">Kullanım Şartları</a>
         <a href="privacy-policy.html">Gizlilik Politikası</a>
         <a href="kvkk.html">KVKK Aydınlatma Metni</a>
         <a href="cookies.html">Çerez ve SDK Tercihleri</a>
@@ -29,62 +29,67 @@
   </header>
 
   <main class="layout">
-    <aside class="toc">
-      <h2>İçindekiler</h2>
-      <a href="#kabul">1. Kabul ve Kapsam</a>
-      <a href="#hizmet">2. Uygulamanın Özellikleri</a>
-      <a href="#silme">3. Medya Silme Sorumluluğu</a>
-      <a href="#kasa">4. Güvenli Kasa ve Parola</a>
-      <a href="#araclar">5. Medya Araçları ve Çıktılar</a>
-      <a href="#reklam">6. Ücretsiz Kullanım ve Reklamlar</a>
-      <a href="#fikri">7. Fikri Mülkiyet</a>
-      <a href="#sorumluluk">8. Sorumluluk Sınırı</a>
-      <a href="#degisiklik">9. Güncellemeler ve İletişim</a>
+    <aside class="toc" aria-label="Bu sayfada">
+      <button type="button" class="toc-toggle" aria-expanded="true">
+        <span>Bu sayfada</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"></polyline></svg>
+      </button>
+      <ul class="toc-list">
+        <li><a href="#kabul"><span class="num">1.</span><span>Kabul ve Kapsam</span></a></li>
+        <li><a href="#hizmet"><span class="num">2.</span><span>Uygulamanın Özellikleri</span></a></li>
+        <li><a href="#silme"><span class="num">3.</span><span>Medya Silme Sorumluluğu</span></a></li>
+        <li><a href="#kasa"><span class="num">4.</span><span>Güvenli Kasa ve Parola</span></a></li>
+        <li><a href="#araclar"><span class="num">5.</span><span>Medya Araçları ve Çıktılar</span></a></li>
+        <li><a href="#reklam"><span class="num">6.</span><span>Ücretsiz Kullanım ve Reklamlar</span></a></li>
+        <li><a href="#fikri"><span class="num">7.</span><span>Fikri Mülkiyet</span></a></li>
+        <li><a href="#sorumluluk"><span class="num">8.</span><span>Sorumluluk Sınırı</span></a></li>
+        <li><a href="#degisiklik"><span class="num">9.</span><span>Güncellemeler ve İletişim</span></a></li>
+      </ul>
     </aside>
 
     <article class="content">
-      <section id="kabul">
-        <h2>1. Kabul ve Kapsam</h2>
+      <section class="doc-section" id="kabul">
+        <h2><span class="num">1.</span> Kabul ve Kapsam</h2>
         <p>Melvora: Galeri ve Kasa uygulamasını indirerek veya kullanarak bu kullanım şartlarını kabul etmiş sayılırsınız. Uygulama <strong>Hasan ÇELENK</strong> tarafından bireysel ve ticari olmayan kişisel cihaz yönetimi amacıyla sunulur.</p>
       </section>
 
-      <section id="hizmet">
-        <h2>2. Uygulamanın Özellikleri</h2>
+      <section class="doc-section" id="hizmet">
+        <h2><span class="num">2.</span> Uygulamanın Özellikleri</h2>
         <p>Melvora; cihaz içi birebir kopya tespiti (SHA-256), benzerlik ve keskinlik önerileri, kaydırarak temizleme, Ay-Ay Temizlik ve Bugün Geçmişte, Akıllı Temizlik Kartları, yerel galeri düzenleme, şifreli yerel kasa, medya sıkıştırma, EXIF temizleme ve Video ve Sesi Ayır araçlarını sunar.</p>
       </section>
 
-      <section id="silme">
-        <h2>3. Medya Silme Sorumluluğu</h2>
+      <section class="doc-section" id="silme">
+        <h2><span class="num">3.</span> Medya Silme Sorumluluğu</h2>
         <p>Silme önerileri yalnızca yardımcı araçtır. Nihai silme kararı tamamen kullanıcıya aittir ve sistem onayı ile gerçekleştirilir. Önemli dosyalarınızı silmeden önce inceleme ekranında kontrol etmeniz ve gerektiğinde yedek almanız önerilir.</p>
       </section>
 
-      <section id="kasa">
-        <h2>4. Güvenli Kasa ve Parola</h2>
+      <section class="doc-section" id="kasa">
+        <h2><span class="num">4.</span> Güvenli Kasa ve Parola</h2>
         <p>Güvenli Kasa PIN kodunuz ve şifreli yedek kurtarma parolanız yalnızca cihazınızda işlenir; geliştiricinin bu parolalara erişimi veya sıfırlama/kurtarma imkânı yoktur. PIN veya yedek parolanın unutulması halinde şifreli içeriklere erişilemeyebilir.</p>
       </section>
 
-      <section id="araclar">
-        <h2>5. Medya Araçları ve Çıktılar</h2>
+      <section class="doc-section" id="araclar">
+        <h2><span class="num">5.</span> Medya Araçları ve Çıktılar</h2>
         <p>Video ve Sesi Ayır, EXIF silici ve medya sıkıştırma araçları orijinal dosyaları otomatik olarak silmez. Oluşturulan yeni kopyaların (sessiz MP4, MP3/M4A, sıkıştırılmış dosya) saklanması, paylaşılması veya orijinalin silinmesi kullanıcının kontrolündedir. Telif hakkına tabi içerikleri yalnızca yasal yetkiniz çerçevesinde işlemelisiniz.</p>
       </section>
 
-      <section id="reklam">
-        <h2>6. Ücretsiz Kullanım ve Reklamlar</h2>
+      <section class="doc-section" id="reklam">
+        <h2><span class="num">6.</span> Ücretsiz Kullanım ve Reklamlar</h2>
         <p>Melvora ücretsizdir ve geliştirme maliyetlerini karşılamak için Google AdMob reklamları gösterir. Reklam içerikleri üçüncü taraf sağlayıcılar tarafından sunulur; reklamlarla kurulan etkileşimler ilgili reklam verenin koşullarına tabidir.</p>
       </section>
 
-      <section id="fikri">
-        <h2>7. Fikri Mülkiyet</h2>
+      <section class="doc-section" id="fikri">
+        <h2><span class="num">7.</span> Fikri Mülkiyet</h2>
         <p>Uygulama adı, logosu, arayüz tasarımı ve özgün kaynak kodları geliştiriciye aittir. Üçüncü taraf açık kaynak bileşenleri (ör. FFmpegKit Audio LGPL-3.0, Inter yazı tipi) kendi lisansları altında kullanılır.</p>
       </section>
 
-      <section id="sorumluluk">
-        <h2>8. Sorumluluk Sınırı</h2>
+      <section class="doc-section" id="sorumluluk">
+        <h2><span class="num">8.</span> Sorumluluk Sınırı</h2>
         <p>Uygulama “olduğu gibi” sunulur. Kullanıcı onayıyla gerçekleştirilen dosya silme işlemlerinden, unutulan kasa/yedek parolalarından veya cihaz arızasından kaynaklanan veri kayıplarından geliştirici sorumlu tutulamaz.</p>
       </section>
 
-      <section id="degisiklik">
-        <h2>9. Güncellemeler ve İletişim</h2>
+      <section class="doc-section" id="degisiklik">
+        <h2><span class="num">9.</span> Güncellemeler ve İletişim</h2>
         <p>Bu şartlar zaman zaman güncellenebilir. Güncel metin bu sayfada yayınlanır. Sorularınız için: <a href="mailto:info@hasancelenk.com">info@hasancelenk.com</a></p>
       </section>
     </article>

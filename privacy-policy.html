@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="tr">
 <head>
   <meta charset="UTF-8">
@@ -13,7 +13,7 @@
       <nav class="top-nav" aria-label="Yasal dokümanlar">
         <a href="index.html">Tümü</a>
         <a href="terms-of-service.html">Kullanım Şartları</a>
-        <a href="privacy-policy.html" aria-current="page">Gizlilik Politikası</a>
+        <a href="privacy-policy.html" class="active">Gizlilik Politikası</a>
         <a href="kvkk.html">KVKK Aydınlatma Metni</a>
         <a href="cookies.html">Çerez ve SDK Tercihleri</a>
         <a href="open-source.html">Açık Kaynak</a>
@@ -29,29 +29,34 @@
   </header>
 
   <main class="layout">
-    <aside class="toc">
-      <h2>İçindekiler</h2>
-      <a href="#genel">1. Temel Gizlilik İlkesi</a>
-      <a href="#cihaz-ici">2. %100 Cihaz İçi İşlenen Veriler</a>
-      <a href="#kasa">3. Güvenli Kasa ve Şifreli Yedek</a>
-      <a href="#reklamlar">4. Reklamlar ve Google UMP</a>
-      <a href="#analitik">5. Analitik ve Çökme Raporlama</a>
-      <a href="#izinler">6. Cihaz İzinleri</a>
-      <a href="#dis-islemler">7. Kullanıcı Başlatımlı Dış İşlemler</a>
-      <a href="#guncelleme">8. Güncelleme ve Uygulama Kataloğu</a>
-      <a href="#saklama">9. Veri Saklama ve Silme</a>
-      <a href="#iletisim">10. İletişim</a>
+    <aside class="toc" aria-label="Bu sayfada">
+      <button type="button" class="toc-toggle" aria-expanded="true">
+        <span>Bu sayfada</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"></polyline></svg>
+      </button>
+      <ul class="toc-list">
+        <li><a href="#genel"><span class="num">1.</span><span>Temel Gizlilik İlkesi</span></a></li>
+        <li><a href="#cihaz-ici"><span class="num">2.</span><span>%100 Cihaz İçi İşlenen Veriler</span></a></li>
+        <li><a href="#kasa"><span class="num">3.</span><span>Güvenli Kasa ve Şifreli Yedek</span></a></li>
+        <li><a href="#reklamlar"><span class="num">4.</span><span>Reklamlar ve Google UMP</span></a></li>
+        <li><a href="#analitik"><span class="num">5.</span><span>Analitik ve Çökme Raporlama</span></a></li>
+        <li><a href="#izinler"><span class="num">6.</span><span>Cihaz İzinleri</span></a></li>
+        <li><a href="#dis-islemler"><span class="num">7.</span><span>Kullanıcı Başlatımlı Dış İşlemler</span></a></li>
+        <li><a href="#guncelleme"><span class="num">8.</span><span>Güncelleme ve Uygulama Kataloğu</span></a></li>
+        <li><a href="#saklama"><span class="num">9.</span><span>Veri Saklama ve Silme</span></a></li>
+        <li><a href="#iletisim"><span class="num">10.</span><span>İletişim</span></a></li>
+      </ul>
     </aside>
 
     <article class="content">
-      <section id="genel">
-        <h2>1. Temel Gizlilik İlkesi</h2>
+      <section class="doc-section" id="genel">
+        <h2><span class="num">1.</span> Temel Gizlilik İlkesi</h2>
         <p>Melvora: Galeri ve Kasa (<strong>“Melvora”</strong>), geliştirici <strong>Hasan ÇELENK</strong> tarafından sunulmaktadır. Uygulamada üyelik, kullanıcı hesabı veya geliştiriciye ait bir bulut medya sunucusu bulunmaz.</p>
         <p>Fotoğraflarınız, videolarınız, kasa içerikleriniz, dosya adlarınız, SHA-256 içerik özetleriniz (hash) ve görsel analiz skorlarınız <strong>yalnızca cihazınız içinde işlenir</strong> ve otomatik olarak hiçbir sunucuya gönderilmez.</p>
       </section>
 
-      <section id="cihaz-ici">
-        <h2>2. %100 Cihaz İçi İşlenen Veriler</h2>
+      <section class="doc-section" id="cihaz-ici">
+        <h2><span class="num">2.</span> %100 Cihaz İçi İşlenen Veriler</h2>
         <ul>
           <li><strong>Birebir kopya ve benzerlik analizi:</strong> Dosyaların SHA-256 özetleri ve görsel keskinlik/benzerlik puanları cihaz içi önbellek ve günlük (journal) dosyalarında tutulur.</li>
           <li><strong>Yerel galeri düzenleme:</strong> Favoriler, etiketler ve albüm gruplandırmaları sistem galerisini değiştirmeden cihaz hafızasında saklanır.</li>
@@ -60,8 +65,8 @@
         </ul>
       </section>
 
-      <section id="kasa">
-        <h2>3. Güvenli Kasa ve Şifreli Yedek</h2>
+      <section class="doc-section" id="kasa">
+        <h2><span class="num">3.</span> Güvenli Kasa ve Şifreli Yedek</h2>
         <ul>
           <li>Kasa PIN doğrulayıcısı <strong>PBKDF2-HMAC-SHA256 (600.000 tur)</strong> ile türetilir ve donanım destekli güvenli depolamada saklanır.</li>
           <li>Kasa dosyaları cihaz içinde doğrulanmış v2 şifreli zarf biçimiyle korunur. Android'de otomatik uygulama yedeklemesi (<code>allowBackup</code>, <code>fullBackupContent</code>) ve veri aktarımı kapalıdır.</li>
@@ -70,8 +75,8 @@
         </ul>
       </section>
 
-      <section id="reklamlar">
-        <h2>4. Reklamlar ve Google UMP</h2>
+      <section class="doc-section" id="reklamlar">
+        <h2><span class="num">4.</span> Reklamlar ve Google UMP</h2>
         <p>Melvora ücretsiz olarak sunulur ve <strong>Google AdMob</strong> reklamları (banner ve belirli aralıklarla araç geçiş reklamları) içerir. Reklam SDK'sının ağ trafiği, cihaz içi medya ilkesinin tek istisnasıdır.</p>
         <ul>
           <li>Google AdMob, reklam sunumu, ölçümleme ve sahtekarlık önleme amacıyla reklam kimliği (AD_ID), IP adresinden türetilebilen yaklaşık konum, reklam etkileşimleri ve teknik teşhis verileri işleyebilir.</li>
@@ -81,13 +86,13 @@
         </ul>
       </section>
 
-      <section id="analitik">
-        <h2>5. Analitik ve Çökme Raporlama</h2>
+      <section class="doc-section" id="analitik">
+        <h2><span class="num">5.</span> Analitik ve Çökme Raporlama</h2>
         <p>Melvora içinde Firebase Analytics ve Firebase Crashlytics bağımlılıkları kaldırılmıştır. Uygulama kendi kullanıcı davranışı analitiğini veya medya verisi içeren çökme raporlarını toplamaz.</p>
       </section>
 
-      <section id="izinler">
-        <h2>6. Cihaz İzinleri</h2>
+      <section class="doc-section" id="izinler">
+        <h2><span class="num">6.</span> Cihaz İzinleri</h2>
         <ul>
           <li><strong>Fotoğraf ve Video Erişimi</strong> (<code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, sınırlı erişimde <code>READ_MEDIA_VISUAL_USER_SELECTED</code>): Galeri taraması, kopya tespiti ve kullanıcı onaylı temizlik için kullanılır.</li>
           <li><strong>Biyometrik Kimlik Doğrulama</strong> (<code>USE_BIOMETRIC</code>): İsteğe bağlı olarak Güvenli Kasa kilidini açmak için kullanılır. Biyometrik veriye uygulama erişmez.</li>
@@ -95,23 +100,23 @@
         </ul>
       </section>
 
-      <section id="dis-islemler">
-        <h2>7. Kullanıcı Başlatımlı Dış İşlemler</h2>
+      <section class="doc-section" id="dis-islemler">
+        <h2><span class="num">7.</span> Kullanıcı Başlatımlı Dış İşlemler</h2>
         <p>Paylaşım, dış oynatıcıda açma, şifreli yedek dışa aktarımı veya yasal/mağaza bağlantılarını tarayıcıda açma işlemleri yalnızca sizin açık eyleminizle başlar. Android <code>FileProvider</code> yalnızca <code>cache/shared_exports/</code> altındaki geçici paylaşım kopyalarına izin verir.</p>
       </section>
 
-      <section id="guncelleme">
-        <h2>8. Uygulama İçi Güncelleme ve Diğer Uygulamalar</h2>
+      <section class="doc-section" id="guncelleme">
+        <h2><span class="num">8.</span> Uygulama İçi Güncelleme ve Diğer Uygulamalar</h2>
         <p>Android sürümünde <strong>Google Play In-App Updates API</strong> aracılığıyla yeni bir sürüm olup olmadığı kontrol edilebilir. Ayrıca <em>Ayarlar → Diğer Uygulamalarım</em> ekranı, aynı geliştiriciye (<code>hcelenk</code>) ait Play Store uygulamalarını listelemek için salt-okunur <code>apps.json</code> kataloğunu okuyabilir; bu isteklerde kişisel veya medya verisi gönderilmez.</p>
       </section>
 
-      <section id="saklama">
-        <h2>9. Veri Saklama ve Silme</h2>
+      <section class="doc-section" id="saklama">
+        <h2><span class="num">9.</span> Veri Saklama ve Silme</h2>
         <p>Uygulamanın tüm yerel verileri cihazınızda bulunur. Temizlik istatistiklerini uygulama içinden sıfırlayabilir, tüm uygulama verilerini Android/iOS ayarlarından veya uygulamayı kaldırarak silebilirsiniz. Üyelik/hesap olmadığı için sunucu taraflı hesap silme gerekmez.</p>
       </section>
 
-      <section id="iletisim">
-        <h2>10. İletişim</h2>
+      <section class="doc-section" id="iletisim">
+        <h2><span class="num">10.</span> İletişim</h2>
         <p>Gizlilik politikası hakkındaki tüm sorularınız için:</p>
         <p><strong>Hasan ÇELENK</strong><br>
         E-posta: <a href="mailto:info@hasancelenk.com">info@hasancelenk.com</a></p>
